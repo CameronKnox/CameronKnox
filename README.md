@@ -3,13 +3,11 @@
 I’m a full-stack developer who builds and ships production web and mobile apps. I focus on turning business requirements into clean, scalable solutions and enjoy working across the stack, from UI to APIs, payments, and infrastructure.
 
 ## What I Work With
-- Frontend: React, TypeScript, React Router, TanStack Query, TailwindCSS, Radix UI
-- Mobile: Capacitor (iOS and Android), push notifications
-- Backend: Node.js, Bun, PostgreSQL, REST APIs, serverless functions
+- Frontend: React, TypeScript, TailwindCSS
+- Backend: Node.js, PostgreSQL, Supabase
+- Mobile: Capacitor (iOS and Android)
 - Payments and Auth: Stripe, Clerk
-- Video: Mux, HLS streaming, resumable uploads
-- Tools and Platforms: Git, GitHub, Vercel, Supabase, Cloudflare, DigitalOcean, Linux
-- Practices: Requirements gathering, stakeholder collaboration, sprint planning
+- Hosting: Vercel
 
 ## Current Focus
 - Building Sportcut, a sports event management and video platform on web, iOS, and Android  
