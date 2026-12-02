@@ -23,4 +23,4 @@ I’m a full-stack developer who builds and ships production web and mobile apps
 - [Sportcut](https://www.sportcut.com/): event registration, payments, game film, and college recruiting tools for clubs, teams, coaches, and players
 - [Towermen Lacrosse](https://www.towermenlacrosse.com/): lacrosse team management platform
 - [Pour Media Group](https://www.pourmediagroup.com/): media company site with secure video management and an admin portal
-- [EZ-EXTR](https://www.ez-extr.com/): marketing site built with React and Tailwind CSS
+- [EZ-EXTR](https://www.ez-extr.com/): website for a family-owned roofing, siding, and gutter contractor
